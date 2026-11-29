@@ -85,13 +85,22 @@ html{overscroll-behavior-y:none}body{-webkit-tap-highlight-color:transparent;-we
 /* NO GLOW / PULSING ANYWHERE (phone + PC). Colours show status instead:
    red = days/weeks happening now, blue = still to come, teal = completed */
 *,*::before,*::after{animation:none!important}
-.g b.ge{background:#2563eb;color:#fff;box-shadow:none}
-.g b.ge.gc{background:#d90f1f;color:#fff;box-shadow:none}
+/* one colour per weekday (Mon–Sun) – same colour on the calendar day, the date label and the activity card */
+.dw0{--wc:#9b2242;--wt:#fff}.dw1{--wc:#c2410c;--wt:#fff}.dw2{--wc:#15803d;--wt:#fff}.dw3{--wc:#1d4ed8;--wt:#fff}.dw4{--wc:#7e22ce;--wt:#fff}.dw5{--wc:#0e7490;--wt:#fff}.dw6{--wc:#f5b942;--wt:#111}
+.g b.ge[class*="dw"],.g b.past[class*="dw"]{background:var(--wc);color:var(--wt);font-weight:800;box-shadow:none}
+.g b.past[class*="dw"]{filter:saturate(.55) brightness(.8)}
+.g b.t{outline:2px solid var(--tx);outline-offset:1px}
+.dtp{display:inline-block;background:var(--wc);color:var(--wt);border-radius:8px;padding:1px 10px;font-weight:800}
+.ev[class*="dw"],.dy[class*="dw"]{border-left:7px solid var(--wc)!important}
+.ev[class*="dw"]{background:color-mix(in srgb,var(--wc) 14%,var(--cd))}
+.dy>summary .dtp{font-size:14px}
+.wd span[class*="dw"]{background:var(--wc);color:var(--wt);border-color:transparent}
+.wd span[class*="dw"] b{color:inherit}
+.cdn{background:#ffffff22!important;color:#e6e6e6!important}
 .wk.wku{box-shadow:none}
 .wk.wku:not(.wkc):not(.wkn){border-color:#2563eb}
 .wk.wku.wkc{border-color:#d90f1f}
-.ev.up{border-color:#2563eb;box-shadow:none}
-.wkc .ev.up{border-color:#d90f1f}
+.ev.up,.wkc .ev.up,.ev.past{border-color:var(--bd);box-shadow:none}
 .cdn{background:#4fb3a926;color:#4fb3a9;border-radius:6px;padding:0 7px;margin-left:6px;font-size:11px;font-weight:700;white-space:nowrap}
 #fs{display:none}
 /* ===================== DESKTOP / PC LAYOUT (screens 1024px and wider) =====================
@@ -218,11 +227,12 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const dn=i=>D.depts.find(d=>d.id==i),save=()=>sv('work',D);
 const chips=e=>(e.depts||[]).map(i=>{const d=dn(i);return d?`<span class="ch" style="--c:${d.color}">${esc(d.name)}</span>`:''}).join('');
 const fmt=d=>new Date(d+'T00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
+const wdi=d=>(new Date(d+'T00:00').getDay()+6)%7;
 const dr=e=>e.end&&e.end!=e.date?fmt(e.date)+' – '+fmt(e.end):fmt(e.date);
 const inM=(e,y,m)=>e.date<=ds(y,m,31)&&(e.end||e.date)>=ds(y,m,1);
 let hold={};const fl0=e=>adm?'':!seen[e.id]?'NEW':seen[e.id]!=e.mod?'UPDATED':'';const flag=e=>adm?'':hold[e.id]||fl0(e);
 const vn=e=>{const ed=`event.preventDefault();event.stopPropagation();edit('${e.id}');setTimeout(()=>{const i=$('#f_l');i&&i.focus()},60)`;return e.loc?`<div class="vn"${adm?` onclick="${ed}"`:''}>📍 ${esc(e.loc)}${adm?' ✏️':''}</div>`:adm?`<div class="vn add" onclick="${ed}">📍 Add venue</div>`:''};
-const card=e=>{const f=flag(e);return `<details class="ev ${(e.end||e.date)>=tdy()?'up':'past'}${e.note||adm?'':' nod'}" data-id="${e.id}" data-s="${e.date}" data-e="${e.end||e.date}"><summary><div class="dt">${dr(e)}${e.time?' · 🕒 '+esc(e.time):''}${f?`<b class="nw">${f}</b>`:''}${(e.end||e.date)<tdy()?'<b class="cdn">✓ Completed</b>':''}</div><div class="tt">${esc(e.title)}</div>${vn(e)}<div>${e.type?`<span class="ch">${esc(e.type)}</span>`:''}${chips(e)}</div></summary>${e.note?`<p>${esc(e.note)}</p>`:''}${adm?`<button class="sm" onclick="edit('${e.id}')">✏️ Edit</button>`:''}</details>`};
+const card=e=>{const f=flag(e);return `<details class="ev ${(e.end||e.date)>=tdy()?'up':'past'}${e.note||adm?'':' nod'} dw${wdi(e.date)}" data-id="${e.id}" data-s="${e.date}" data-e="${e.end||e.date}"><summary><div class="dt"><span class="dtp">${dr(e)}</span>${e.time?' · 🕒 '+esc(e.time):''}${f?`<b class="nw">${f}</b>`:''}${(e.end||e.date)<tdy()?'<b class="cdn">✓ Completed</b>':''}</div><div class="tt">${esc(e.title)}</div>${vn(e)}<div>${e.type?`<span class="ch">${esc(e.type)}</span>`:''}${chips(e)}</div></summary>${e.note?`<p>${esc(e.note)}</p>`:''}${adm?`<button class="sm" onclick="edit('${e.id}')">✏️ Edit</button>`:''}</details>`};
 const sorted=l=>l.slice().sort((a,b)=>(a.date+(a.time||'')).localeCompare(b.date+(b.time||'')));
 async function init(){let r=null;try{const x=await fetch('events.json?'+Date.now());if(x.ok)r=await x.json()}catch(e){}
  if(r)sv('cache',r);D=(ld('isadm')&&ld('work'))||r||ld('cache')||EMB;
@@ -251,7 +261,7 @@ function cal(){const vis=e=>!fd||(e.depts||[]).includes(fd),all=D.events.filter(
  <div class="mt2">${MN.map((m,i)=>`<button id="m${i}" class="${i==M?'on':''}" onclick="jump(${i})">${m.slice(0,3)}</button>`).join('')}</div><div id="sl">`;
  for(let m=0;m<12;m++){const f=(new Date(Y,m,1).getDay()+6)%7,n=new Date(Y,m+1,0).getDate(),es=sorted(all.filter(e=>inM(e,Y,m)));
   let c='';for(let i=0;i<f;i++)c+='<b style="visibility:hidden"></b>';
-  for(let d=1;d<=n;d++){const s=ds(Y,m,d),has=es.some(e=>e.date<=s&&(e.end||e.date)>=s);c+=`<b class="${has?(s>=td?'ge'+(s>=tw0&&s<=tw1?' gc':''):'past'):''} ${s==td?'t':''}" ${has?`onclick="hl('${s}',${m})"`:''}>${d}</b>`}
+  for(let d=1;d<=n;d++){const s=ds(Y,m,d),has=es.some(e=>e.date<=s&&(e.end||e.date)>=s);c+=`<b class="${has?(s>=td?'ge'+(s>=tw0&&s<=tw1?' gc':''):'past')+' dw'+((f+d-1)%7):''} ${s==td?'t':''}" ${has?`onclick="hl('${s}',${m})"`:''}>${d}</b>`}
   h+=`<section class="sl"><div class="mbox"><h2>${MN[m]} ${Y}</h2>${adm?`<textarea class="mnb" rows="2" placeholder="📝 Note for ${MN[m]} (all members will see it)" oninput="mnote('${Y}-${pad(m+1)}',this.value)">${esc((D.mnotes||{})[Y+'-'+pad(m+1)])}</textarea>`:(D.mnotes||{})[Y+'-'+pad(m+1)]?`<div class="mnb">📝 ${esc(D.mnotes[Y+'-'+pad(m+1)])}</div>`:''}<div class="g">${'MTWTFSS'.split('').map(x=>`<i>${x}</i>`).join('')}${c}</div></div><h3>Activities in ${MN[m]} (${es.length})</h3><div id="ls${m}">${es.length?(fd?fl(es):wkh(es,m)):'<div class="em">No activities listed yet.</div>'}</div><button class="sm" onclick="cp(${m})">📋 Copy / share this month's list</button></section>`}
  $('#main').innerHTML=h+'</div>';const sl=$('#sl');sl.scrollLeft=M*sl.clientWidth;
  sl.onscroll=()=>{const i=Math.round(sl.scrollLeft/sl.clientWidth);if(i!=M){M=i;HP('replaceState');document.querySelectorAll('.mt2 button').forEach((b,k)=>b.className=k==M?'on':'')}}}
@@ -263,8 +273,8 @@ function twk(){const n=new Date(),k=(n.getDay()+6)%7,f=o=>{const d=new Date(n.ge
 function tdy(){const n=new Date();return ds(n.getFullYear(),n.getMonth(),n.getDate())}
 function days(l,cur){const t=tdy(),g={};l.forEach(e=>(g[e.date]=g[e.date]||[]).push(e));
  return Object.keys(g).sort().map(k=>{const a=g[k],up=a.some(e=>(e.end||e.date)>=t),op=true;
-  return `<details class="dy ${up?'up':''}" ${op?'open':''}><summary>${fmt(k)} <small>· ${a.length} ${a.length==1?'activity':'activities'}</small></summary>${a.map(card).join('')}</details>`}).join('')}
-function wdays(l){const g={};l.forEach(e=>g[e.date]=(g[e.date]||0)+1);return Object.keys(g).sort().map(k=>`<span>${new Date(k+'T00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric'})}${g[k]>1?' <b>×'+g[k]+'</b>':''}</span>`).join('')}
+  return `<details class="dy ${up?'up':''} dw${wdi(k)}" ${op?'open':''}><summary><span class="dtp">${fmt(k)}</span> <small>· ${a.length} ${a.length==1?'activity':'activities'}</small></summary>${a.map(card).join('')}</details>`}).join('')}
+function wdays(l){const g={};l.forEach(e=>g[e.date]=(g[e.date]||0)+1);return Object.keys(g).sort().map(k=>`<span class="dw${wdi(k)}">${new Date(k+'T00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric'})}${g[k]>1?' <b>×'+g[k]+'</b>':''}</span>`).join('')}
 function wkh(es,m){const f=(new Date(Y,m,1).getDay()+6)%7,n=new Date(Y,m+1,0).getDate(),M1=ds(Y,m,1),
  o=d=>d+(d%10==1&&d!=11?'st':d%10==2&&d!=12?'nd':d%10==3&&d!=13?'rd':'th'),dm=d=>new Date(Y,m,d).getDate(),wd=d=>{const x=new Date(Y,m,d);return ds(x.getFullYear(),x.getMonth(),x.getDate())},
  mo=d=>new Date(Y,m,d).toLocaleDateString('en-GB',{month:'short'}),
