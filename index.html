@@ -90,7 +90,7 @@ const vn=e=>{const ed=`event.preventDefault();event.stopPropagation();edit('${e.
 const card=e=>{const f=flag(e);return `<details class="ev ${(e.end||e.date)>=tdy()?'up':'past'}${e.note||adm?'':' nod'}" data-s="${e.date}" data-e="${e.end||e.date}"><summary><div class="dt">${dr(e)}${e.time?' · 🕒 '+esc(e.time):''}${f?`<b class="nw">${f}</b>`:''}</div><div class="tt">${esc(e.title)}</div>${vn(e)}<div>${e.type?`<span class="ch">${esc(e.type)}</span>`:''}${chips(e)}</div></summary>${e.note?`<p>${esc(e.note)}</p>`:''}${adm?`<button class="sm" onclick="edit('${e.id}')">✏️ Edit</button>`:''}</details>`};
 const sorted=l=>l.slice().sort((a,b)=>(a.date+(a.time||'')).localeCompare(b.date+(b.time||'')));
 async function init(){let r=null;try{const x=await fetch('events.json?'+Date.now());if(x.ok)r=await x.json()}catch(e){}
- if(r)sv('cache',r);D=EMB;seen=null;
+ if(r)sv('cache',r);D=(ld('isadm')&&ld('work'))||r||ld('cache')||EMB;
  if(!seen){seen={};D.events.forEach(e=>seen[e.id]=e.mod);sv('seen',seen)}HP('replaceState');go()}
 function vw(v){V=v;hs();go()}
 function go(){$('#bk').style.display=hd>0?'block':'none';['cal','dep','adm','prn'].forEach(k=>$('#t_'+k).className=k==V?'on':'');
@@ -143,14 +143,33 @@ function admv(){if(!adm){$('#main').innerHTML='<div class="pn"><button onclick="
  <div class="yr"><button onclick="yr(-1)">‹</button>${Y}<button onclick="yr(1)">›</button></div>
  <details class="mf"><summary><h3 style="display:inline">DEPARTMENTS / MINISTRIES (${D.depts.length})</h3></summary>${D.depts.map((d,i)=>`<span class="ch" style="--c:${d.color}">${i+1}. ${esc(d.name)} <a onclick="rmd('${d.id}')" style="cursor:pointer">✕</a></span>`).join('')}
  <div style="display:flex;gap:6px;margin-top:8px"><input id="nd" placeholder="New department"><input id="nc" type="color" value="#2980b9" style="width:54px"><button onclick="addd()">Add</button></div></details>
- <h3>SEND UPDATES TO MEMBERS</h3><button class="on" onclick="pub()">📤 Publish events.json</button>
- <p class="mt" style="color:var(--mu);font-size:13px">Upload the downloaded events.json next to index.html (GitHub). Every member sees the update next time they open the app.</p>
- <button onclick="imp()">📥 Import events.json</button> <button onclick="pin()">🔢 Change PIN</button> <button onclick="adm=false;go()">Log out</button></div>`}
+ <h3>SEND UPDATES TO MEMBERS</h3><button class="on" onclick="pub()">📤 Publish to GitHub</button> <button onclick="gset()">⚙️ GitHub settings</button>
+ <p class="mt" style="color:var(--mu);font-size:13px">Saves events.json straight to your GitHub repository. Members see the update the next time they open the app (GitHub Pages may take about a minute to refresh).</p>
+ <button onclick="dl()">💾 Download events.json</button> <button onclick="imp()">📥 Import events.json</button> <button onclick="pin()">🔢 Change PIN</button> <button onclick="adm=false;go()">Log out</button></div>`}
 function login(){const p=prompt('Admin PIN');if(p===(ld('pin')||'1234')){adm=true;sv('isadm',1);go()}else if(p!==null)alert('Wrong PIN')}
 function pin(){const p=prompt('New PIN (4+ digits)');if(p&&p.length>3){sv('pin',p);alert('PIN changed on this device')}}
 function addd(){const n=$('#nd').value.trim();if(!n)return;D.depts.push({id:'d'+Date.now().toString(36),name:n,color:$('#nc').value});save();go()}
 function rmd(i){if(!confirm('Remove this department?'))return;D.depts=D.depts.filter(d=>d.id!=i);D.events.forEach(e=>e.depts=(e.depts||[]).filter(x=>x!=i));save();go()}
-function pub(){D.updated=new Date().toISOString();D.v=(D.v||0)+1;save();const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(D,null,1)],{type:'application/json'}));a.download='events.json';a.click()}
+const gh=()=>ld('gh')||{};
+function gset(){const g=gh();
+ const o=prompt('GitHub username or organisation (owner)',g.o||'');if(o===null)return;
+ const r=prompt('Repository name (e.g. Calendar-Of-Events)',g.r||'Calendar-Of-Events');if(r===null)return;
+ const b=prompt('Branch',g.b||'main');if(b===null)return;
+ const t=prompt('GitHub access token (fine-grained, Contents: Read and write, only for this repo). Leave blank to keep the current one.','');if(t===null)return;
+ sv('gh',{o:o.trim(),r:r.trim(),b:(b.trim()||'main'),t:t.trim()||g.t||''});alert('GitHub settings saved on this device')}
+function dl(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(D,null,1)],{type:'application/json'}));a.download='events.json';a.click()}
+const b64=t=>{const u=new TextEncoder().encode(t);let b='';u.forEach(c=>b+=String.fromCharCode(c));return btoa(b)};
+async function pub(){const g=gh();if(!g.o||!g.r||!g.t){alert('Set up GitHub first (tap GitHub settings).');return gset()}
+ D.updated=new Date().toISOString();D.v=(D.v||0)+1;save();
+ const u=`https://api.github.com/repos/${g.o}/${g.r}/contents/events.json`,H={Authorization:'Bearer '+g.t,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
+ const btn=document.activeElement;if(btn&&btn.tagName=='BUTTON'){btn.disabled=true;btn.textContent='Publishing…'}
+ try{let sha;const x=await fetch(u+'?ref='+encodeURIComponent(g.b)+'&t='+Date.now(),{headers:H});
+  if(x.ok)sha=(await x.json()).sha;else if(x.status!=404)throw new Error(x.status==401?'Token rejected (401). Check the token.':x.status==403?'Access denied (403). Token needs Contents: Read and write.':'GitHub error '+x.status);
+  const y=await fetch(u,{method:'PUT',headers:H,body:JSON.stringify({message:'Update events (v'+D.v+')',content:b64(JSON.stringify(D,null,1)),branch:g.b,...(sha?{sha}:{})})});
+  if(!y.ok){const e=await y.json().catch(()=>({}));throw new Error(e.message||'GitHub error '+y.status)}
+  alert('✅ Published to GitHub. Members will see the update shortly.')}
+ catch(e){alert('❌ Could not publish: '+e.message+'\n\nYour changes are saved on this device. You can retry, or use Download events.json.')}
+ go()}
 function imp(){const i=document.createElement('input');i.type='file';i.accept='.json';i.onchange=()=>{const r=new FileReader();r.onload=()=>{try{D=JSON.parse(r.result);save();go()}catch(e){alert('Invalid file')}};r.readAsText(i.files[0])};i.click()}
 function edit(id,ty){hs();const e=id?D.events.find(x=>x.id==id):{depts:[],date:ds(Y,M,1),type:ty||''};
  $('#dg').innerHTML=`<label>Event / activity</label><input id="f_t" value="${esc(e.title)}"><label>Type (optional – for events not in the yearly plan)</label><input id="f_ty" list="tys" value="${esc(e.type)}" placeholder="e.g. Wedding, Burial"><datalist id="tys"><option value="Wedding"><option value="Burial"><option value="Memorial service"><option value="Baptism"><option value="Dedication"><option value="Visit"><option value="Special service"></datalist><label>Date</label><input id="f_d" type="date" value="${e.date}"><label>Ends (for a week or multi-day event, optional)</label><input id="f_e" type="date" value="${e.end||''}"><label>Time</label><input id="f_tm" value="${esc(e.time)}" placeholder="e.g. 9:00 AM – 12:00 PM"><label>Venue / location</label><input id="f_l" value="${esc(e.loc)}" placeholder="e.g. Main Sanctuary, Church Compound"><label>Who is involved / details</label><textarea id="f_n" rows="3">${esc(e.note)}</textarea><label>Departments involved</label><div>${D.depts.map(d=>`<label class="dr"><input type="checkbox" class="dc" value="${d.id}" ${(e.depts||[]).includes(d.id)?'checked':''}>${esc(d.name)}</label>`).join('')}</div><div style="margin-top:10px;display:flex;gap:6px"><button class="on" onclick="sevt('${id||''}')">Save</button><button onclick="$('#dg').close()">Cancel</button>${id?`<button onclick="del('${id}')" style="margin-left:auto">🗑</button>`:''}</div>`;$('#dg').showModal()}
