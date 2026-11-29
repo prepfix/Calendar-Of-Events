@@ -1,0 +1,1990 @@
+{
+ "v": 2,
+ "updated": "2026-11-29T19:31:12.598Z",
+ "themes": {
+  "2026": "Year Of Divine Alignment And Kingdom Advancement"
+ },
+ "depts": [
+  {
+   "id": "dwholechurch",
+   "name": "Whole Church",
+   "color": "#16a085"
+  },
+  {
+   "id": "dyouth",
+   "name": "Youth",
+   "color": "#8e44ad"
+  },
+  {
+   "id": "dsundayschool",
+   "name": "Sunday School",
+   "color": "#d35400"
+  },
+  {
+   "id": "devangelism",
+   "name": "Evangelism",
+   "color": "#27ae60"
+  },
+  {
+   "id": "djunioryouth",
+   "name": "Junior Youth",
+   "color": "#7f8c8d"
+  },
+  {
+   "id": "dkmf",
+   "name": "K.M.F",
+   "color": "#e84393"
+  },
+  {
+   "id": "dpw",
+   "name": "P&W",
+   "color": "#0984e3"
+  },
+  {
+   "id": "dushering",
+   "name": "Ushering",
+   "color": "#6c5ce7"
+  },
+  {
+   "id": "dvvw",
+   "name": "V.V.W",
+   "color": "#00b894"
+  },
+  {
+   "id": "dcouples",
+   "name": "Couples",
+   "color": "#e17055"
+  },
+  {
+   "id": "dyoungcouples",
+   "name": "Young Couples",
+   "color": "#636e72"
+  },
+  {
+   "id": "dexcandidate",
+   "name": "Ex-Candidate",
+   "color": "#d63031"
+  },
+  {
+   "id": "dtrainingcommittee",
+   "name": "Training Committee",
+   "color": "#fdcb6e"
+  },
+  {
+   "id": "dwelfarewellness",
+   "name": "Welfare & Wellness",
+   "color": "#a29bfe"
+  },
+  {
+   "id": "dseniors",
+   "name": "Seniors",
+   "color": "#55efc4"
+  },
+  {
+   "id": "dprayercommittee",
+   "name": "Prayer Committee",
+   "color": "#fab1a0"
+  }
+ ],
+ "events": [
+  {
+   "title": "New Year Service",
+   "date": "2026-01-04",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_001",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Mini-Kesha",
+   "date": "2026-01-23",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_002",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Revival",
+   "date": "2026-01-29",
+   "end": "2026-02-01",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_003",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Ex-Candidate Mentorshipprayer",
+   "date": "2026-01-31",
+   "end": "",
+   "depts": [
+    "djunioryouth"
+   ],
+   "id": "e2026_004",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Retreat",
+   "date": "2026-01-31",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_005",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers & Agm",
+   "date": "2026-02-01",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_006",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Holy Communion",
+   "date": "2026-02-01",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_007",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Retreat",
+   "date": "2026-02-07",
+   "end": "",
+   "depts": [
+    "dpw"
+   ],
+   "id": "e2026_008",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Training",
+   "date": "2026-02-07",
+   "end": "",
+   "depts": [
+    "dushering"
+   ],
+   "id": "e2026_009",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Bishopolic Visit",
+   "date": "2026-02-08",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_010",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-02-08",
+   "end": "",
+   "depts": [
+    "dvvw"
+   ],
+   "id": "e2026_011",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayer Kesha",
+   "date": "2026-02-13",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_012",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Retreat",
+   "date": "2026-02-14",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_013",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Dinner",
+   "date": "2026-02-15",
+   "end": "",
+   "depts": [
+    "dcouples"
+   ],
+   "id": "e2026_014",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Seminar",
+   "date": "2026-02-20",
+   "end": "",
+   "depts": [
+    "dpw"
+   ],
+   "id": "e2026_015",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Coffee Date",
+   "date": "2026-02-21",
+   "end": "",
+   "depts": [
+    "djunioryouth"
+   ],
+   "id": "e2026_016",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-02-22",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_017",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Mentorship",
+   "date": "2026-02-22",
+   "end": "",
+   "depts": [
+    "dyoungcouples"
+   ],
+   "id": "e2026_018",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Revival",
+   "date": "2026-02-27",
+   "end": "2026-03-01",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_019",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Mentorship",
+   "date": "2026-02-28",
+   "end": "",
+   "depts": [
+    "dexcandidate"
+   ],
+   "id": "e2026_020",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-03-01",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_021",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Retreat",
+   "date": "2026-03-07",
+   "end": "",
+   "depts": [
+    "dpw"
+   ],
+   "id": "e2026_022",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Training",
+   "date": "2026-03-07",
+   "end": "",
+   "depts": [
+    "devangelism"
+   ],
+   "id": "e2026_023",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Visit",
+   "date": "2026-03-08",
+   "end": "",
+   "depts": [
+    "dvvw"
+   ],
+   "id": "e2026_024",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Seminar",
+   "date": "2026-03-08",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_025",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Open Airs",
+   "date": "2026-03-12",
+   "end": "2026-03-15",
+   "depts": [
+    "devangelism"
+   ],
+   "id": "e2026_026",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Teacher’s Training",
+   "date": "2026-03-15",
+   "end": "",
+   "depts": [
+    "dsundayschool"
+   ],
+   "id": "e2026_027",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Retreat/Training",
+   "date": "2026-03-20",
+   "end": "",
+   "depts": [
+    "devangelism"
+   ],
+   "id": "e2026_028",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Church Workers Training",
+   "date": "2026-03-21",
+   "end": "",
+   "depts": [
+    "dtrainingcommittee"
+   ],
+   "id": "e2026_029",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Health Talk",
+   "date": "2026-03-22",
+   "end": "",
+   "depts": [
+    "dwelfarewellness"
+   ],
+   "id": "e2026_030",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Street Worship",
+   "date": "2026-03-27",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_031",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Mentorship",
+   "date": "2026-03-28",
+   "end": "",
+   "depts": [
+    "dexcandidate"
+   ],
+   "id": "e2026_032",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Retreat",
+   "date": "2026-03-28",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_033",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Worship Afternoon",
+   "date": "2026-03-29",
+   "end": "",
+   "depts": [
+    "dpw"
+   ],
+   "id": "e2026_034",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-03-29",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_035",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "External Mission",
+   "date": "2026-04-01",
+   "end": "2026-04-05",
+   "depts": [
+    "devangelism",
+    "dyouth"
+   ],
+   "id": "e2026_036",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-04-05",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_037",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Movie Night",
+   "date": "2026-04-06",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_038",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Camp",
+   "date": "2026-04-07",
+   "end": "2026-04-09",
+   "depts": [
+    "dsundayschool"
+   ],
+   "id": "e2026_039",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Holy Communion",
+   "date": "2026-04-12",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_040",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Baptism",
+   "date": "2026-04-12",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_041",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Meet Up",
+   "date": "2026-04-15",
+   "end": "",
+   "depts": [
+    "djunioryouth"
+   ],
+   "id": "e2026_042",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Retreat",
+   "date": "2026-04-18",
+   "end": "",
+   "depts": [
+    "djunioryouth"
+   ],
+   "id": "e2026_043",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Young Mothers Seminar & Blessed Ladies",
+   "date": "2026-04-19",
+   "end": "",
+   "depts": [
+    "dvvw"
+   ],
+   "id": "e2026_044",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Mentorship",
+   "date": "2026-04-25",
+   "end": "",
+   "depts": [
+    "dexcandidate"
+   ],
+   "id": "e2026_045",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Benchmarking",
+   "date": "2026-04-25",
+   "end": "",
+   "depts": [
+    "dpw"
+   ],
+   "id": "e2026_046",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Children Dedication",
+   "date": "2026-04-26",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_047",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-04-26",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_048",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Teachers Prayer Retreat",
+   "date": "2026-05-01",
+   "end": "",
+   "depts": [
+    "dsundayschool"
+   ],
+   "id": "e2026_049",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prison Mission",
+   "date": "2026-05-01",
+   "end": "",
+   "depts": [
+    "devangelism"
+   ],
+   "id": "e2026_050",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Chapo Festival",
+   "date": "2026-05-01",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_051",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Breakfast",
+   "date": "2026-05-02",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_052",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayer",
+   "date": "2026-05-03",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_053",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Seminar",
+   "date": "2026-05-03",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_054",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Mother’s Sunday",
+   "date": "2026-05-10",
+   "end": "",
+   "depts": [
+    "dvvw"
+   ],
+   "id": "e2026_055",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Seminar",
+   "date": "2026-05-10",
+   "end": "",
+   "depts": [
+    "dseniors"
+   ],
+   "id": "e2026_056",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Teacher’s Training",
+   "date": "2026-05-16",
+   "end": "",
+   "depts": [
+    "dsundayschool"
+   ],
+   "id": "e2026_057",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Rev’s Visit",
+   "date": "2026-05-17",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_058",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Hospital Mission",
+   "date": "2026-05-23",
+   "end": "",
+   "depts": [
+    "devangelism"
+   ],
+   "id": "e2026_059",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Leader’s Training",
+   "date": "2026-05-30",
+   "end": "",
+   "depts": [
+    "dtrainingcommittee"
+   ],
+   "id": "e2026_060",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Mentorship",
+   "date": "2026-05-30",
+   "end": "",
+   "depts": [
+    "dexcandidate"
+   ],
+   "id": "e2026_061",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-05-31",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_062",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Children’s Rally",
+   "date": "2026-06-01",
+   "end": "",
+   "depts": [
+    "dsundayschool"
+   ],
+   "id": "e2026_063",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Revival",
+   "date": "2026-06-04",
+   "end": "2026-06-07",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_064",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Holy Communion",
+   "date": "2026-06-07",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_065",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-06-07",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_066",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayer Retreat",
+   "date": "2026-06-12",
+   "end": "",
+   "depts": [
+    "dpw"
+   ],
+   "id": "e2026_067",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Meet Up",
+   "date": "2026-06-13",
+   "end": "",
+   "depts": [
+    "djunioryouth"
+   ],
+   "id": "e2026_068",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-06-14",
+   "end": "",
+   "depts": [
+    "dvvw"
+   ],
+   "id": "e2026_069",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Business & Investment Week",
+   "date": "2026-06-15",
+   "end": "2026-06-21",
+   "depts": [
+    "dwelfarewellness"
+   ],
+   "id": "e2026_070",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Father’s Sunday & Pa Upgrade",
+   "date": "2026-06-21",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_071",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayer Kesha",
+   "date": "2026-06-26",
+   "end": "",
+   "depts": [
+    "dprayercommittee"
+   ],
+   "id": "e2026_072",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Mentorship",
+   "date": "2026-06-27",
+   "end": "",
+   "depts": [
+    "dexcandidate"
+   ],
+   "id": "e2026_073",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "African Sunday",
+   "date": "2026-06-28",
+   "end": "",
+   "depts": [
+    "dpw"
+   ],
+   "id": "e2026_074",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-06-28",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_075",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Training",
+   "date": "2026-06-28",
+   "end": "",
+   "depts": [
+    "devangelism"
+   ],
+   "id": "e2026_076",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-07-05",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_077",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Mentorship",
+   "date": "2026-07-05",
+   "end": "",
+   "depts": [
+    "dyoungcouples"
+   ],
+   "id": "e2026_078",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Seminar",
+   "date": "2026-07-05",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_079",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Mega Crusade",
+   "date": "2026-07-09",
+   "end": "",
+   "depts": [
+    "devangelism"
+   ],
+   "id": "e2026_080",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-07-12",
+   "end": "",
+   "depts": [
+    "dvvw"
+   ],
+   "id": "e2026_081",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Dinner",
+   "date": "2026-07-19",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_082",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Mentorship",
+   "date": "2026-07-25",
+   "end": "",
+   "depts": [
+    "dexcandidate"
+   ],
+   "id": "e2026_083",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Blessed Ladies’ Seminar",
+   "date": "2026-07-26",
+   "end": "",
+   "depts": [
+    "dvvw"
+   ],
+   "id": "e2026_084",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-07-26",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_085",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Holy Communion",
+   "date": "2026-08-02",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_086",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-08-02",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_087",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Children’s Retreat",
+   "date": "2026-08-08",
+   "end": "",
+   "depts": [
+    "dsundayschool"
+   ],
+   "id": "e2026_088",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Children’s Home/Elderly’ Visit",
+   "date": "2026-08-08",
+   "end": "",
+   "depts": [
+    "devangelism"
+   ],
+   "id": "e2026_089",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-08-09",
+   "end": "",
+   "depts": [
+    "dvvw"
+   ],
+   "id": "e2026_090",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Teens Conference",
+   "date": "2026-08-12",
+   "end": "2026-08-14",
+   "depts": [
+    "djunioryouth"
+   ],
+   "id": "e2026_091",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Baptism",
+   "date": "2026-08-16",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_092",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Meet Up",
+   "date": "2026-08-19",
+   "end": "",
+   "depts": [
+    "djunioryouth"
+   ],
+   "id": "e2026_093",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Kesha",
+   "date": "2026-08-21",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_094",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Mentorship",
+   "date": "2026-08-29",
+   "end": "",
+   "depts": [
+    "dexcandidate"
+   ],
+   "id": "e2026_095",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Convocation",
+   "date": "2026-08-30",
+   "end": "",
+   "depts": [
+    "dexcandidate"
+   ],
+   "id": "e2026_096",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-08-30",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_097",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Revival",
+   "date": "2026-09-03",
+   "end": "2026-09-06",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_098",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Church Workers Training",
+   "date": "2026-09-05",
+   "end": "",
+   "depts": [
+    "dtrainingcommittee"
+   ],
+   "id": "e2026_099",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-09-06",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_100",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayer Kesha",
+   "date": "2026-09-11",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_101",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-09-13",
+   "end": "",
+   "depts": [
+    "dvvw"
+   ],
+   "id": "e2026_102",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Seminar",
+   "date": "2026-09-18",
+   "end": "",
+   "depts": [
+    "dpw"
+   ],
+   "id": "e2026_103",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Church Prayer Kesha",
+   "date": "2026-09-25",
+   "end": "",
+   "depts": [
+    "dprayercommittee"
+   ],
+   "id": "e2026_104",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Wopra Sunday",
+   "date": "2026-09-27",
+   "end": "",
+   "depts": [
+    "dpw"
+   ],
+   "id": "e2026_105",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Inter-Varsity Worship",
+   "date": "2026-09-27",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_106",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Campus Mission",
+   "date": "2026-10-01",
+   "end": "",
+   "depts": [
+    "devangelism"
+   ],
+   "id": "e2026_107",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Youth Sunday & Chapo Fest",
+   "date": "2026-10-04",
+   "end": "2026-10-07",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_108",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-10-04",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_109",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Seniors Retreat",
+   "date": "2026-10-10",
+   "end": "",
+   "depts": [
+    "dseniors"
+   ],
+   "id": "e2026_110",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Teacher’s Retreat",
+   "date": "2026-10-10",
+   "end": "",
+   "depts": [
+    "dsundayschool"
+   ],
+   "id": "e2026_111",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Breakfast",
+   "date": "2026-10-10",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_112",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Children Dedication",
+   "date": "2026-10-11",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_113",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-10-11",
+   "end": "",
+   "depts": [
+    "dvvw"
+   ],
+   "id": "e2026_114",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayer Retreat",
+   "date": "2026-10-17",
+   "end": "",
+   "depts": [
+    "dpw"
+   ],
+   "id": "e2026_115",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Meet Up",
+   "date": "2026-10-17",
+   "end": "",
+   "depts": [
+    "djunioryouth"
+   ],
+   "id": "e2026_116",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Sports Sunday",
+   "date": "2026-10-18",
+   "end": "",
+   "depts": [
+    "dwelfarewellness"
+   ],
+   "id": "e2026_117",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Retreat & Goat",
+   "date": "2026-10-20",
+   "end": "",
+   "depts": [
+    "dvvw"
+   ],
+   "id": "e2026_118",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Goat Eating",
+   "date": "2026-10-20",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_119",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Worship Night",
+   "date": "2026-10-23",
+   "end": "",
+   "depts": [
+    "dpw"
+   ],
+   "id": "e2026_120",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Holy Communion",
+   "date": "2026-10-25",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_121",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Mentorship",
+   "date": "2026-10-25",
+   "end": "",
+   "depts": [
+    "dyoungcouples"
+   ],
+   "id": "e2026_122",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-10-25",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_123",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Open Airs",
+   "date": "2026-10-29",
+   "end": "2026-11-01",
+   "depts": [
+    "devangelism"
+   ],
+   "id": "e2026_124",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-11-01",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_125",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Movie Night",
+   "date": "2026-11-02",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_126",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Kesha",
+   "date": "2026-11-06",
+   "end": "",
+   "depts": [
+    "dvvw"
+   ],
+   "id": "e2026_127",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Sunday School Sunday",
+   "date": "2026-11-08",
+   "end": "",
+   "depts": [
+    "dsundayschool"
+   ],
+   "id": "e2026_128",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-11-08",
+   "end": "",
+   "depts": [
+    "dvvw"
+   ],
+   "id": "e2026_129",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Boys To Men Of Honor Program",
+   "date": "2026-11-09",
+   "end": "2026-11-11",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_130",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Meet Up",
+   "date": "2026-11-13",
+   "end": "",
+   "depts": [
+    "djunioryouth"
+   ],
+   "id": "e2026_131",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Leaders Retreat",
+   "date": "2026-11-14",
+   "end": "",
+   "depts": [
+    "dtrainingcommittee"
+   ],
+   "id": "e2026_132",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Teens Sunday",
+   "date": "2026-11-22",
+   "end": "",
+   "depts": [
+    "djunioryouth"
+   ],
+   "id": "e2026_133",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Seminar",
+   "date": "2026-11-22",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_134",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Revival",
+   "date": "2026-11-26",
+   "end": "2026-11-29",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_135",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Workers Goat Eating",
+   "date": "2026-11-29",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_136",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Open Air",
+   "date": "2026-12-02",
+   "end": "2026-12-06",
+   "depts": [
+    "devangelism"
+   ],
+   "id": "e2026_137",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Retreat",
+   "date": "2026-12-05",
+   "end": "",
+   "depts": [
+    "djunioryouth"
+   ],
+   "id": "e2026_138",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Holy Communion",
+   "date": "2026-12-06",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_139",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-12-06",
+   "end": "",
+   "depts": [
+    "dkmf"
+   ],
+   "id": "e2026_140",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Meet Up",
+   "date": "2026-12-11",
+   "end": "",
+   "depts": [
+    "djunioryouth"
+   ],
+   "id": "e2026_141",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "End Year Party",
+   "date": "2026-12-12",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_142",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-12-13",
+   "end": "",
+   "depts": [
+    "dvvw"
+   ],
+   "id": "e2026_143",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "End Year Fellowship",
+   "date": "2026-12-13",
+   "end": "",
+   "depts": [
+    "dyoungcouples"
+   ],
+   "id": "e2026_144",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Prayers",
+   "date": "2026-12-27",
+   "end": "",
+   "depts": [
+    "dyouth"
+   ],
+   "id": "e2026_145",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "title": "Cross Over Kesha",
+   "date": "2026-12-31",
+   "end": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "id": "e2026_146",
+   "time": "",
+   "loc": "",
+   "note": "",
+   "mod": "2026-11-29T00:00:00Z"
+  }
+ ]
+}
