@@ -1,6 +1,6 @@
 {
- "v": 4,
- "updated": "2026-11-29T20:27:59.074Z",
+ "v": 5,
+ "updated": "2026-11-29T21:01:13.971Z",
  "themes": {
   "2026": "Year Of Divine Alignment And Kingdom Advancement"
  },
@@ -1985,20 +1985,6 @@
    "loc": "",
    "note": "",
    "mod": "2026-11-29T00:00:00Z"
-  },
-  {
-   "id": "emx2ajphm",
-   "type": "",
-   "title": "Morning Devotion",
-   "date": "2026-11-29",
-   "end": "",
-   "time": "11:30pm-12:30pm",
-   "loc": "Church",
-   "note": "",
-   "depts": [
-    "dwholechurch"
-   ],
-   "mod": "2026-11-29T20:27:55.211Z"
   }
  ]
 }
