@@ -82,8 +82,16 @@ html{overscroll-behavior-y:none}body{-webkit-tap-highlight-color:transparent;-we
 .wk.wkn:not([open]){border-color:#ff3b3b;animation:rg 1.2s infinite}.wk.wkn:not([open]) .wt em{background:#d90f1f;color:#fff}
 .wk[open]{animation:none!important}.wk[open]>summary{padding-bottom:10px;border-bottom:1px solid var(--bd)}
 .sl>h3{text-transform:uppercase}
-/* glow only for the week we are in; other upcoming weeks stay still (red NEW/UPDATED glow is kept) */
-.wk.wku:not(.wkc):not(.wkn):not([open]){animation:none;box-shadow:none}
+/* NO GLOW / PULSING ANYWHERE (phone + PC). Colours show status instead:
+   red = days/weeks happening now, blue = still to come, teal = completed */
+*,*::before,*::after{animation:none!important}
+.g b.ge{background:#2563eb;color:#fff;box-shadow:none}
+.g b.ge.gc{background:#d90f1f;color:#fff;box-shadow:none}
+.wk.wku{box-shadow:none}
+.wk.wku:not(.wkc):not(.wkn){border-color:#2563eb}
+.wk.wku.wkc{border-color:#d90f1f}
+.ev.up{border-color:#2563eb;box-shadow:none}
+.wkc .ev.up{border-color:#d90f1f}
 .cdn{background:#4fb3a926;color:#4fb3a9;border-radius:6px;padding:0 7px;margin-left:6px;font-size:11px;font-weight:700;white-space:nowrap}
 #fs{display:none}
 /* ===================== DESKTOP / PC LAYOUT (screens 1024px and wider) =====================
