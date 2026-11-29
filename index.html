@@ -82,6 +82,7 @@ html{overscroll-behavior-y:none}body{-webkit-tap-highlight-color:transparent;-we
 .wk.wkn:not([open]){border-color:#ff3b3b;animation:rg 1.2s infinite}.wk.wkn:not([open]) .wt em{background:#d90f1f;color:#fff}
 .wk[open]{animation:none!important}.wk[open]>summary{padding-bottom:10px;border-bottom:1px solid var(--bd)}
 .sl>h3{text-transform:uppercase}
+details.ev:not(.nod){cursor:pointer}
 /* NO GLOW / PULSING ANYWHERE (phone + PC). Colours show status instead:
    red = days/weeks happening now, blue = still to come, teal = completed */
 *,*::before,*::after{animation:none!important}
@@ -345,7 +346,7 @@ function gtxt(d){const all=sorted(D.events.filter(e=>(e.depts||[]).includes(d.id
 function exg(id){shr(gtxt(dn(id)))}
 function exall(){shr(D.depts.map(gtxt).join('\n━━━━━━━━━━━━\n\n'))}
 init();
-</script><script>document.addEventListener('click',e=>{const d=e.target.closest('details.ev');if(d&&d.open&&!e.target.closest('summary,button,a,input,textarea,select,label'))d.open=false});</script>
+</script><script>document.addEventListener('click',e=>{const d=e.target.closest('details.ev');if(d&&!d.classList.contains('nod')&&!e.target.closest('summary,button,a,input,textarea,select,label'))d.open=!d.open});</script>
 <script>(function(){let x0,y0,st=0,en=0,on=0;
 document.addEventListener('touchstart',e=>{const sl=e.target.closest('#sl');on=!!sl&&V=='cal';if(!on)return;const t=e.touches[0];x0=t.clientX;y0=t.clientY;st=sl.scrollLeft<=2;en=sl.scrollLeft+sl.clientWidth>=sl.scrollWidth-2},{passive:true});
 document.addEventListener('touchend',e=>{if(!on)return;on=0;const t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;if(Math.abs(dx)<60||Math.abs(dx)<Math.abs(dy)*1.5)return;
