@@ -93,11 +93,11 @@ const card=e=>{const f=flag(e);return `<details class="ev ${(e.end||e.date)>=tdy
 const sorted=l=>l.slice().sort((a,b)=>(a.date+(a.time||'')).localeCompare(b.date+(b.time||'')));
 async function init(){let r=null;try{const x=await fetch('events.json?'+Date.now());if(x.ok)r=await x.json()}catch(e){}
  if(r)sv('cache',r);D=(ld('isadm')&&ld('work'))||r||ld('cache')||EMB;
- if(!seen){seen={};D.events.forEach(e=>seen[e.id]=e.mod);sv('seen',seen)}HP('replaceState');go()}
+ if(!seen){seen={};D.events.forEach(e=>seen[e.id]=e.mod);sv('seen',seen)}{const ids=new Set(D.events.map(e=>e.id));Object.keys(seen).forEach(k=>{if(!ids.has(k))delete seen[k]});sv('seen',seen)}HP('replaceState');go()}
 function vw(v){V=v;hs();go()}
 function go(){$('#bk').style.display=hd>0?'block':'none';['cal','dep','adm','prn'].forEach(k=>$('#t_'+k).className=k==V?'on':'');
  $('#th').innerHTML=`<small>THEME OF ${Y}</small>${esc(D.themes[Y]||'—')}`;
- const n=D.events.filter(e=>flag(e)).length,b=$('#bn');b.style.display=n&&V=='cal'?'block':'none';b.textContent=`🔔 ${n} new/changed event${n>1?'s':''} — tap to mark as seen`;
+ const na=D.events.filter(e=>flag(e)=='NEW').length,nu=D.events.filter(e=>flag(e)=='UPDATED').length,n=na+nu,b=$('#bn');b.style.display=n&&V=='cal'?'block':'none';b.textContent='🔔 '+[na?na+' new event'+(na>1?'s':'')+' added':'',nu?nu+' updated':''].filter(Boolean).join(' · ')+' — tap to mark as seen';
  b.onclick=()=>{D.events.forEach(e=>seen[e.id]=e.mod);sv('seen',seen);go()};
  V=='cal'?cal():V=='dep'?dep():V=='prn'?prn():admv()}
 function prn(){const mh=m=>{const f=(new Date(Y,m,1).getDay()+6)%7,n=new Date(Y,m+1,0).getDate(),es=sorted(D.events.filter(e=>inM(e,Y,m)));let c='';for(let i=0;i<f;i++)c+='<b></b>';
@@ -162,7 +162,7 @@ function gset(){const g=gh();
 function dl(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(D,null,1)],{type:'application/json'}));a.download='events.json';a.click()}
 const b64=t=>{const u=new TextEncoder().encode(t);let b='';u.forEach(c=>b+=String.fromCharCode(c));return btoa(b)};
 async function pub(){const g=gh();if(!g.o||!g.r||!g.t){alert('Set up GitHub first (tap GitHub settings).');return gset()}
- D.updated=new Date().toISOString();D.v=(D.v||0)+1;save();
+ D.updated=new Date().toISOString();D.v=(D.v||0)+1;save();D.events.forEach(e=>seen[e.id]=e.mod);sv('seen',seen);
  const u=`https://api.github.com/repos/${g.o}/${g.r}/contents/events.json`,H={Authorization:'Bearer '+g.t,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
  const btn=document.activeElement;if(btn&&btn.tagName=='BUTTON'){btn.disabled=true;btn.textContent='Publishing…'}
  try{let sha;const x=await fetch(u+'?ref='+encodeURIComponent(g.b)+'&t='+Date.now(),{headers:H});
@@ -202,4 +202,30 @@ document.addEventListener('touchstart',e=>{const sl=e.target.closest('#sl');on=!
 document.addEventListener('touchend',e=>{if(!on)return;on=0;const t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;if(Math.abs(dx)<60||Math.abs(dx)<Math.abs(dy)*1.5)return;
 if(dx<0&&en&&M==11){Y++;M=0;hs();go()}else if(dx>0&&st&&M==0){Y--;M=11;hs();go()}},{passive:true});})();</script>
 <script>if('serviceWorker' in navigator&&location.protocol.startsWith('http'))addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
+<script>
+/* ===== PUSH NOTIFICATIONS (OneSignal) — paste your OneSignal App ID below ===== */
+const OS_APP_ID='PASTE-ONESIGNAL-APP-ID';
+(function(){
+ if(!OS_APP_ID||OS_APP_ID.startsWith('PASTE'))return;
+ window.OneSignalDeferred=window.OneSignalDeferred||[];
+ const sc=document.createElement('script');sc.src='https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';sc.defer=true;document.head.appendChild(sc);
+ OneSignalDeferred.push(async OS=>{try{await OS.init({appId:OS_APP_ID,serviceWorkerPath:'sw.js',serviceWorkerParam:{scope:'./'},allowLocalhostAsSecureOrigin:true})}catch(e){}});
+ const st=document.createElement('style');
+ st.textContent='#ng{position:fixed;inset:0;z-index:999;background:var(--bg);color:var(--tx);display:flex;align-items:center;justify-content:center;padding:24px;text-align:center}#ng>div{max-width:380px}#ng h2{margin:6px 0 10px;color:var(--ac)}#ng p{color:var(--mu);line-height:1.5}#ng button{margin-top:14px;padding:12px 20px;font-size:16px}@media print{#ng{display:none!important}}';
+ document.head.appendChild(st);
+ const ios=/iphone|ipad|ipod/i.test(navigator.userAgent),sa=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+ const show=(h,p,b)=>{let g=document.getElementById('ng');if(!g){g=document.createElement('div');g.id='ng';document.body.appendChild(g)}g.innerHTML='<div><div style="font-size:52px">🔔</div><h2>'+h+'</h2><p>'+p+'</p>'+(b||'')+'</div>'};
+ const hide=()=>{const g=document.getElementById('ng');g&&g.remove()};
+ function check(){
+  if(!('Notification' in window)){if(ios&&!sa)show('Install the app first','On iPhone: tap the Share button, choose “Add to Home Screen”, then open the app from its icon and allow notifications.');return}
+  const p=Notification.permission;
+  if(p==='granted'){hide();OneSignalDeferred.push(OS=>{try{OS.User.PushSubscription.optIn()}catch(e){}});return}
+  if(p==='denied'){show('Notifications are blocked','You must allow notifications to use this app. Open your phone or browser settings for this app (tap the lock icon next to the address, or Settings → Apps → this app → Notifications), switch notifications on, then come back.','<button class="on" onclick="location.reload()">I have turned it on — reload</button>');return}
+  show('Allow notifications','Please tap Allow on the next step, so you are told when new events are added to the church calendar.','<button class="on" id="ngb">🔔 Allow notifications</button>');
+  document.getElementById('ngb').onclick=async()=>{try{if(window.OneSignal&&OneSignal.Notifications)await OneSignal.Notifications.requestPermission();else await Notification.requestPermission()}catch(e){}check()};
+ }
+ check();
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});
+})();
+</script>
 </body></html>
