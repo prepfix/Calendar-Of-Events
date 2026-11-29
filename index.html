@@ -82,6 +82,7 @@ html{overscroll-behavior-y:none}body{-webkit-tap-highlight-color:transparent;-we
 .wk.wkn:not([open]){border-color:#ff3b3b;animation:rg 1.2s infinite}.wk.wkn:not([open]) .wt em{background:#d90f1f;color:#fff}
 .wk[open]{animation:none!important}.wk[open]>summary{padding-bottom:10px;border-bottom:1px solid var(--bd)}
 .sl>h3{text-transform:uppercase}
+.cdn{background:#4fb3a926;color:#4fb3a9;border-radius:6px;padding:0 7px;margin-left:6px;font-size:11px;font-weight:700;white-space:nowrap}
 #fs{display:none}
 /* ===================== DESKTOP / PC LAYOUT (screens 1024px and wider) =====================
    Everything below is inside this media query, so the phone layout above is untouched. */
@@ -211,7 +212,7 @@ const dr=e=>e.end&&e.end!=e.date?fmt(e.date)+' – '+fmt(e.end):fmt(e.date);
 const inM=(e,y,m)=>e.date<=ds(y,m,31)&&(e.end||e.date)>=ds(y,m,1);
 let hold={};const fl0=e=>adm?'':!seen[e.id]?'NEW':seen[e.id]!=e.mod?'UPDATED':'';const flag=e=>adm?'':hold[e.id]||fl0(e);
 const vn=e=>{const ed=`event.preventDefault();event.stopPropagation();edit('${e.id}');setTimeout(()=>{const i=$('#f_l');i&&i.focus()},60)`;return e.loc?`<div class="vn"${adm?` onclick="${ed}"`:''}>📍 ${esc(e.loc)}${adm?' ✏️':''}</div>`:adm?`<div class="vn add" onclick="${ed}">📍 Add venue</div>`:''};
-const card=e=>{const f=flag(e);return `<details class="ev ${(e.end||e.date)>=tdy()?'up':'past'}${e.note||adm?'':' nod'}" data-id="${e.id}" data-s="${e.date}" data-e="${e.end||e.date}"><summary><div class="dt">${dr(e)}${e.time?' · 🕒 '+esc(e.time):''}${f?`<b class="nw">${f}</b>`:''}</div><div class="tt">${esc(e.title)}</div>${vn(e)}<div>${e.type?`<span class="ch">${esc(e.type)}</span>`:''}${chips(e)}</div></summary>${e.note?`<p>${esc(e.note)}</p>`:''}${adm?`<button class="sm" onclick="edit('${e.id}')">✏️ Edit</button>`:''}</details>`};
+const card=e=>{const f=flag(e);return `<details class="ev ${(e.end||e.date)>=tdy()?'up':'past'}${e.note||adm?'':' nod'}" data-id="${e.id}" data-s="${e.date}" data-e="${e.end||e.date}"><summary><div class="dt">${dr(e)}${e.time?' · 🕒 '+esc(e.time):''}${f?`<b class="nw">${f}</b>`:''}${(e.end||e.date)<tdy()?'<b class="cdn">✓ Completed</b>':''}</div><div class="tt">${esc(e.title)}</div>${vn(e)}<div>${e.type?`<span class="ch">${esc(e.type)}</span>`:''}${chips(e)}</div></summary>${e.note?`<p>${esc(e.note)}</p>`:''}${adm?`<button class="sm" onclick="edit('${e.id}')">✏️ Edit</button>`:''}</details>`};
 const sorted=l=>l.slice().sort((a,b)=>(a.date+(a.time||'')).localeCompare(b.date+(b.time||'')));
 async function init(){let r=null;try{const x=await fetch('events.json?'+Date.now());if(x.ok)r=await x.json()}catch(e){}
  if(r)sv('cache',r);D=(ld('isadm')&&ld('work'))||r||ld('cache')||EMB;
@@ -246,7 +247,7 @@ function cal(){const vis=e=>!fd||(e.depts||[]).includes(fd),all=D.events.filter(
  sl.onscroll=()=>{const i=Math.round(sl.scrollLeft/sl.clientWidth);if(i!=M){M=i;HP('replaceState');document.querySelectorAll('.mt2 button').forEach((b,k)=>b.className=k==M?'on':'')}}}
 function jump(i){M=i;hs();const s=$('#sl');s.scrollTo({left:i*s.clientWidth,behavior:'smooth'})}
 function gsum(d,i){const t=tdy(),all=sorted(D.events.filter(e=>(e.depts||[]).includes(d.id)&&e.date<=Y+'-12-31'&&(e.end||e.date)>=Y+'-01-01')),dn_=all.filter(e=>(e.end||e.date)<t).length,up=all.filter(e=>(e.end||e.date)>=t),nx=up[0];
- return `<div class="gr ${fd==d.id?'on':''}" onclick="fd='${d.id}';hs();go()"><span class="ch" style="--c:${d.color}">${i+1}. ${esc(d.name)}</span> <b>${all.length}</b> event${all.length==1?'':'s'} · ✅ ${dn_} done · ⏳ ${up.length} coming<br><small>${nx?'Next: '+fmt(nx.date)+' – '+esc(nx.title):all.length?'All events done':'No events yet'}</small></div>`}
+ return `<div class="gr ${fd==d.id?'on':''}" onclick="fd='${d.id}';hs();go()"><span class="ch" style="--c:${d.color}">${i+1}. ${esc(d.name)}</span> <b>${all.length}</b> event${all.length==1?'':'s'} · ✅ ${dn_} completed · ⏳ ${up.length} upcoming<br><small>${nx?'Next: '+fmt(nx.date)+' – '+esc(nx.title):all.length?'All events completed':'No events yet'}</small></div>`}
 function fl(es){return '<div class="fm">'+es.map(e=>card(e).replace('<details ','<details open ')).join('')+'</div>'}
 function twk(){const n=new Date(),k=(n.getDay()+6)%7,f=o=>{const d=new Date(n.getFullYear(),n.getMonth(),n.getDate()+o);return ds(d.getFullYear(),d.getMonth(),d.getDate())};return [f(-k),f(6-k)]}
 function tdy(){const n=new Date();return ds(n.getFullYear(),n.getMonth(),n.getDate())}
