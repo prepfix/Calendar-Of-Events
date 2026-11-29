@@ -8,10 +8,17 @@ jobs:
   notify:
     runs-on: ubuntu-latest
     env:
-      APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
-      REST_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+      APP_ID: 9889292d-cbae-47d7-ad50-9229f7e22ad2
+      RAW_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
       SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
     steps:
+      - name: Prepare key
+        run: |
+          KEY=$(printf '%s' "$RAW_KEY" | tr -d '[:space:]"')
+          echo "REST key length: ${#KEY} characters (0 means the secret is empty or misnamed)"
+          echo "::add-mask::$KEY"
+          echo "REST_KEY=$KEY" >> "$GITHUB_ENV"
+
       - name: Send a test notification (manual run only)
         if: github.event_name == 'workflow_dispatch'
         run: |
