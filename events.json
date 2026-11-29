@@ -1,6 +1,6 @@
 {
- "v": 8,
- "updated": "2026-11-29T22:14:51.933Z",
+ "v": 9,
+ "updated": "2026-11-29T23:10:06.246Z",
  "themes": {
   "2026": "Year Of Divine Alignment And Kingdom Advancement"
  },
@@ -1985,6 +1985,20 @@
    "loc": "",
    "note": "",
    "mod": "2026-11-29T00:00:00Z"
+  },
+  {
+   "id": "emx2gaqvx",
+   "type": "",
+   "title": "Wedding",
+   "date": "2026-12-05",
+   "end": "",
+   "time": "10:00am-4:00pm",
+   "loc": "Church, Reception Ack",
+   "note": "",
+   "depts": [
+    "dwholechurch"
+   ],
+   "mod": "2026-11-29T23:08:54.813Z"
   }
  ],
  "mnotes": {
