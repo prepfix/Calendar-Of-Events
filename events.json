@@ -1,6 +1,6 @@
 {
- "v": 12,
- "updated": "2026-11-30T15:37:18.501Z",
+ "v": 11,
+ "updated": "2026-11-30T16:30:06.667Z",
  "themes": {
   "2026": "Year Of Divine Alignment And Kingdom Advancement"
  },
@@ -2018,134 +2018,15 @@
  "mnotes": {
   "2026-11": ""
  },
- "weekly": [
-  {
-   "id": "wmx3ecdag",
-   "title": "FELLOWSHIP",
-   "day": 0,
-   "time": "7:00pm-8:00pm",
-   "loc": "Church Sanctuary",
-   "note": "",
-   "depts": [
-    "dyouth"
-   ],
-   "off": []
-  },
-  {
-   "id": "wmx3efeda",
-   "title": "MUMBI FELLOWSHIP",
-   "day": 1,
-   "time": "6:30PM-7:30PM",
-   "loc": "WANGUKU'S HOME",
-   "note": "",
-   "depts": []
-  },
-  {
-   "id": "wmx3eg38o",
-   "title": "MID WEEK SERVICE",
-   "day": 2,
-   "time": "7:00PM-8:00PM",
-   "loc": "Church Sanctuary",
-   "note": "",
-   "depts": [
-    "dwholechurch"
-   ]
-  },
-  {
-   "id": "wmx3eh8a2",
-   "title": "JERUSALEM FELLOWSHIP",
-   "day": 3,
-   "time": "6:30PM-7:30PM",
-   "loc": "Complex Hall",
-   "note": "",
-   "depts": []
-  },
-  {
-   "id": "wmx3ei8uo",
-   "title": "KANDUNDU FELLOWSHIP",
-   "day": 3,
-   "time": "5:00PM-6:00PM",
-   "loc": "MAMA AMANI'S HOME",
-   "note": "",
-   "depts": []
-  },
-  {
-   "id": "wmx3ejcey",
-   "title": "TOWN FELLOWSHIP",
-   "day": 3,
-   "time": "6:00PM-7:00PM",
-   "loc": "Complex Hall",
-   "note": "",
-   "depts": []
-  },
-  {
-   "id": "wmx3el42d",
-   "title": "MILIMANI FELLOWSHIP",
-   "day": 3,
-   "time": "7:00PM-8:00PM",
-   "loc": "Complex Hall",
-   "note": "",
-   "depts": []
-  },
-  {
-   "id": "wmx3elsfe",
-   "title": "PENIEL FELLOWSHIP",
-   "day": 3,
-   "time": "7:45PM-8:45PM",
-   "loc": "",
-   "note": "",
-   "depts": []
-  },
-  {
-   "id": "wmx3emek3",
-   "title": "DISCIPLESHIP CLASS",
-   "day": 6,
-   "time": "8:00AM-9:00AM",
-   "loc": "Complex Hall",
-   "note": "",
-   "depts": []
-  }
- ],
+ "weekly": [],
  "gallery": [
   {
-   "id": "gmx3d2jyf",
-   "title": "TEENS SUNDAY",
+   "id": "gmx3hexq2",
+   "title": "Teen Sunday",
    "date": "2026-11-29",
    "url": "https://photos.app.goo.gl/fQRHPUyNShPzY2xa9",
    "note": "",
-   "mod": "2026-11-30T14:26:19.912Z"
-  },
-  {
-   "id": "gmx3ex5de",
-   "title": "SUNDAY SERVICE",
-   "date": "2026-11-22",
-   "url": "https://photos.app.goo.gl/ui34zSNCyWy8wiJ57",
-   "note": "",
-   "mod": "2026-11-30T15:20:35.872Z"
-  },
-  {
-   "id": "gmx3exxy2",
-   "title": "SUNDAY SERVICE",
-   "date": "2026-11-15",
-   "url": "https://photos.app.goo.gl/VMdftxF45e3ydZEx9",
-   "note": "",
-   "mod": "2026-11-30T15:20:44.022Z"
-  },
-  {
-   "id": "gmx3ezd55",
-   "title": "SUNDAY SCHOOL SERVICE",
-   "date": "2026-11-08",
-   "url": "https://photos.app.goo.gl/reRLzTFPpjtq39ri8",
-   "note": "",
-   "mod": "2026-11-30T15:19:50.345Z"
-  },
-  {
-   "id": "gmx3f05cx",
-   "title": "SUNDAY SERVICE",
-   "date": "2026-11-01",
-   "url": "https://photos.app.goo.gl/tkD2UHv2Tq3SUqxS7",
-   "note": "",
-   "mod": "2026-11-30T15:20:26.913Z"
+   "mod": "2026-11-30T16:27:56.090Z"
   }
  ],
  "wnotes": {}
