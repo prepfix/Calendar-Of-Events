@@ -32,7 +32,7 @@ dialog{background:var(--cd);color:var(--tx);border:1px solid var(--ac);border-ra
 .pgs{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pm{border:1px solid #bbb;border-radius:6px;padding:6px;break-inside:avoid}.pm:nth-child(6n){break-after:page}
 .pm h4{margin:0 0 4px;text-align:center;background:#b9770e;color:#fff;padding:2px;font-size:13px}.pg{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:11px;gap:1px}.pg i{font-style:normal;font-weight:700;color:#666}.pg b{font-weight:400;padding:1px}.pg b.pe{background:#f5b942;font-weight:800;border-radius:3px}
 .pl{font-size:11px;border-top:1px dotted #ccc;padding:2px 0}.pl em{color:#666}.pf{text-align:center;font-size:11px;color:#555;margin-top:8px}
-@media print{@page{size:A4 landscape;margin:8mm}body{background:#fff;max-width:none;padding:0!important}main{padding:0!important;margin:0!important;width:auto!important}header,#th,.tabs,#bn,footer,.nop{display:none!important}.pp{margin:0;padding:0}}
+@media print{@page{size:A4 portrait;margin:8mm}body{background:#fff;max-width:none;padding:0!important}main{padding:0!important;margin:0!important;width:auto!important}header,#th,.tabs,#bn,footer,.nop{display:none!important}.pp{margin:0;padding:0}}
 summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}.ev>summary::after,.df>summary::after,.mf>summary::after{content:'▾';float:right;color:var(--mu)}.ev[open]>summary::after,.df[open]>summary::after,.mf[open]>summary::after{content:'▴'}.df{background:var(--cd);border:1px solid var(--bd);border-left:5px solid var(--c);border-radius:12px;padding:10px 12px;margin-bottom:8px}.df>summary{font-weight:700}.df .ev{background:var(--bg)}.ev summary .tt{padding-right:20px}
 .mbox{border:1.5px solid var(--bd);border-radius:18px;padding:10px}.wk{border:1.5px solid var(--bd);border-radius:14px;padding:10px;margin-bottom:8px;background:var(--bg)}.wk>summary{font-weight:700;color:var(--ac);font-size:13px;letter-spacing:.5px}.wk>summary::after{content:'▾';float:right;color:var(--mu)}.wk[open]>summary::after{content:'▴'}.wk>.em{padding:4px}
 .dy{border:1px solid var(--bd);border-radius:12px;padding:8px;margin:8px 0}.dy>summary{font-weight:700;font-size:14px}.dy>summary::after{content:'▾';float:right;color:var(--mu)}.dy[open]>summary::after{content:'▴'}.dy.up{border-color:var(--ac);animation:gl 1.8s infinite}.dy.up>summary{color:var(--ac)}.ev.up{box-shadow:0 0 8px #f5b94255}.ev.past{border-left-color:var(--bd);opacity:.8}.ev.hl,.ev.up.hl{box-shadow:0 0 16px var(--ac);border-color:var(--ac)}
@@ -335,7 +335,7 @@ body.fab #fab{display:flex}
 .xbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0 4px}
 .xbar .xl{flex:1 1 100%;font-size:13px;color:var(--mu)}
 .xbar button{flex:1;padding:11px 6px;border-radius:12px;font:700 14px var(--sans);cursor:pointer;background:var(--ac);color:#111;border:0}
-@media print{body.ppr>*:not(#pdoc){display:none!important}body.ppr #pdoc{display:block!important;color:#000;background:#fff}body.ppr{background:#fff!important}body.ppr #pdoc *{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 landscape;margin:8mm}}
+@media print{body.ppr>*:not(#pdoc){display:none!important}body.ppr #pdoc{display:block!important;color:#000;background:#fff}body.ppr{background:#fff!important}body.ppr #pdoc *{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 portrait;margin:8mm}}
 @media print{.xh{text-align:center}.xh h1{font:700 18pt Arial;margin:0}.xh h2{font:700 13pt Arial;margin:2px 0}.xth{font:italic 10pt Arial;margin-bottom:6px}.xh h3{font:700 11pt Arial;color:#fff;padding:5px;margin:6px 0 4px;-webkit-print-color-adjust:exact;print-color-adjust:exact}.xm{font:700 11pt Arial;margin:12px 0 3px;border-bottom:2px solid #333;page-break-after:avoid}.xm small{font-weight:400}.xt{width:100%;border-collapse:collapse;font:9.5pt Arial}.xt th{background:#e6e6e6;border:1px solid #888;padding:3px;text-align:left;-webkit-print-color-adjust:exact;print-color-adjust:exact}.xt td{border:1px solid #999;padding:3px;vertical-align:top}.xt thead{display:table-header-group}.xt tr{page-break-inside:avoid}.xf{text-align:center;font:8pt Arial;margin-top:14px;color:#555}}
 
 /* ===== PC: fixed-height page. Top bar + month/department toolbar stay put; calendar fits the screen; only the Church / Personal list scrolls ===== */
@@ -366,17 +366,17 @@ body.fab #fab{display:flex}
 }
 @media screen and (min-width:1024px) and (max-height:760px){#sl>.sl.cur>.mbox .vod{display:none}}
 
-/* ===== PRINT PAGE (A4 landscape, colours kept, same-date activities grouped) ===== */
-.pzw{width:281mm;margin:0 auto;transform-origin:top left}
+/* ===== PRINT PAGE (A4 portrait, single column, colours kept, same-date activities grouped) ===== */
+.pzw{width:194mm;margin:0 auto;transform-origin:top left}
 .pzw,.pzw *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.pzp{position:relative;width:281mm;height:192mm;margin:10px auto;background:#fff;color:#111;font:8.6pt/1.25 Arial,Helvetica,sans-serif;overflow:hidden;box-shadow:0 2px 12px #0009}
-.pzh{display:flex;align-items:center;gap:4mm;height:11mm;border-bottom:.7mm solid #b9770e}
+.pzp{position:relative;display:flex;flex-direction:column;width:194mm;height:279mm;margin:10px auto;background:#fff;color:#111;font:8.6pt/1.25 Arial,Helvetica,sans-serif;overflow:hidden;box-shadow:0 2px 12px #0009}
+.pzh{display:flex;align-items:center;gap:4mm;flex:none;min-height:11mm;padding-bottom:1mm;border-bottom:.7mm solid #b9770e}
 .pzt b{display:block;font-size:13pt;letter-spacing:.3px}.pzt span{color:#b9770e;font-weight:700;font-size:10pt}
 .pzth{flex:1;text-align:center;font-style:italic;font-weight:700;font-size:9.5pt}
-.pzk{font-size:6.3pt;color:#444;text-align:right;line-height:1.35}
+.pzk{max-width:68mm;font-size:6.3pt;color:#444;text-align:right;line-height:1.35}
 .pzk s{display:inline-block;width:6.5mm;text-align:center;border-radius:1mm;font-weight:700;font-size:6.3pt;margin-left:.6mm;text-decoration:none}
 .pzk u{display:inline-block;min-width:3mm;height:3mm;line-height:3mm;border-radius:1.5mm;background:#111;color:#fff;font-size:5.5pt;font-weight:800;text-align:center;text-decoration:none;vertical-align:middle}
-.pzcols{display:grid;grid-template-columns:1fr 1fr;gap:3mm;margin-top:3mm;height:172mm}
+.pzcols{display:block;flex:1 1 auto;min-height:0;overflow:hidden;margin-top:3mm;margin-bottom:7mm}
 .pzcol{display:flex;flex-direction:column;gap:3mm;min-width:0}
 .pzm{border:.3mm solid #999;border-radius:1.5mm;overflow:hidden}
 .pzmh{display:flex;justify-content:space-between;align-items:center;background:#b9770e;color:#fff;font-weight:800;letter-spacing:.8px;font-size:9.5pt;padding:1mm 2.5mm}.pzmh small{font-weight:600;letter-spacing:0;font-size:7.5pt}
@@ -833,7 +833,7 @@ function xbar(){const {d}=xrows();return `<div class="xbar"><div class="xl">Save
 function prY(){let p=document.getElementById('pdoc');if(!p){p=document.createElement('div');p.id='pdoc';document.body.appendChild(p)}p.innerHTML=xhtml();document.body.classList.add('ppr');
  const done=()=>{document.body.classList.remove('ppr');p.innerHTML=''};addEventListener('afterprint',done,{once:true});setTimeout(()=>{try{window.print()}catch(e){done()}},80)}
 function xdl(name,type,txt){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{a.remove();URL.revokeObjectURL(a.href)},1500)}
-function docY(){xdl(xname()+'.doc','application/msword','\ufeff<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>Calendar</title><style>@page{size:29.7cm 21cm;mso-page-orientation:landscape;margin:12mm}'+XCSS+'</style></head><body>'+xhtml()+'</body></html>')}
+function docY(){xdl(xname()+'.doc','application/msword','\ufeff<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>Calendar</title><style>@page{size:21cm 29.7cm;mso-page-orientation:portrait;margin:12mm}'+XCSS+'</style></head><body>'+xhtml()+'</body></html>')}
 function csvY(){const {d,all}=xrows(),q=v=>'"'+String(v??'').replace(/"/g,'""')+'"',H=['Month','Start date','End date','Time','Activity','Type','Venue','Department','Notes'];
  const r=all.map(e=>[MN[+e.date.slice(5,7)-1],e.date,e.end||'',e.time||'',e.title,e.type||'',e.loc||'',(e.depts||[]).map(i=>dn(i)?dn(i).name:'').filter(Boolean).join(', '),e.note||''].map(q).join(','));
  xdl(xname()+'.csv','text/csv;charset=utf-8','\ufeff'+[H.map(q).join(',')].concat(r).join('\r\n'))}
@@ -845,25 +845,37 @@ function go(){D.weekly=D.weekly||[];D.gallery=D.gallery||[];D.wnotes=D.wnotes||{
  if(V!='cal'){document.body.classList.remove('fcs');const k=$('#cdk');if(k)k.innerHTML=''}V=='cal'?cal():V=='wk'?weekly():V=='gal'?gallery():V=='dep'?dep():V=='prn'?prn():V=='me'?mine():admv()}
 function WC(i){return ['#9b2242','#c2410c','#15803d','#1d4ed8','#7e22ce','#0e7490','#f5b942'][i]}
 function WT(i){return i==6?'#111':'#fff'}
-function prFit(){const w=document.getElementById('pzw');if(!w||!w.parentElement)return;w.style.zoom=Math.min(1,(w.parentElement.clientWidth-8)/1062)}
+function prFit(){const w=document.getElementById('pzw');if(!w||!w.parentElement)return;w.style.zoom=Math.min(1,(w.parentElement.clientWidth-8)/733)}
 addEventListener('resize',prFit);
-function prn(){const CAP=166,GAP=3,WN=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+function prn(){const CAP=248,GAP=3,WN=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
  const dnames=e=>(e.depts||[]).map(i=>dn(i)).filter(Boolean);
+ const host=document.createElement('div');host.className='pzp';host.setAttribute('style','position:fixed;left:-99999px;top:0;visibility:hidden;height:auto;overflow:visible;margin:0;box-shadow:none;display:block;width:194mm');host.innerHTML='<div class="pzcol"></div>';document.body.appendChild(host);const hc=host.firstChild;
+ const mh=html=>{hc.innerHTML=html;return hc.firstElementChild.offsetHeight*25.4/96};
  const blk=m=>{const f=(new Date(Y,m,1).getDay()+6)%7,n=new Date(Y,m+1,0).getDate(),M1=ds(Y,m,1),es=sorted(D.events.filter(e=>inM(e,Y,m)));let c='';
   for(let i=0;i<f;i++)c+='<b class="z0"></b>';
   for(let d=1;d<=n;d++){const s=ds(Y,m,d),k=es.filter(e=>e.date<=s&&(e.end||e.date)>=s).length,w=(f+d-1)%7;c+=k?`<b style="background:${WC(w)};color:${WT(w)}">${d}${k>1?`<u>${k}</u>`:''}</b>`:`<b class="z0">${d}</b>`}
-  const g={};es.forEach(e=>{(g[e.date]=g[e.date]||[]).push(e)});let lines=0,gc=0;
-  const list=Object.keys(g).sort().map(k=>{const a=g[k],w=wdi(k),inm=k>=M1;gc++;
-   const it=a.map(e=>{const dd=dnames(e),multi=e.end&&e.end!=e.date;lines+=Math.max(1,Math.ceil(((e.title||'').length+dd.map(x=>x.name).join(', ').length+(e.time?e.time.length+3:0)+(e.loc?e.loc.length+3:0)+(multi?16:0))/56));
+  const g={};es.forEach(e=>{(g[e.date]=g[e.date]||[]).push(e)});
+  const groups=Object.keys(g).sort().map(k=>{const a=g[k],w=wdi(k),inm=k>=M1;
+   const it=a.map(e=>{const dd=dnames(e),multi=e.end&&e.end!=e.date;
     return `<div><b>${esc(e.title)}</b>${multi?` <span class="pzr">→ ${esc(fmt(e.end))}</span>`:''}${e.time?' · '+esc(e.time):''}${e.loc?' · '+esc(e.loc):''}${dd.length?` <span class="pzs">${dd.map(x=>`<s style="background:${x.color}"></s>${esc(x.name)}`).join(' ')}</span>`:''}</div>`}).join('');
-   return `<div class="pzg" style="--wc:${WC(w)};--wt:${WT(w)}"><div class="pzd"><b>${esc(new Date(k+'T00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric'}))}</b>${inm?'':'<small>'+MN[+k.slice(5,7)-1].slice(0,3)+'</small>'}${a.length>1?`<em>×${a.length}</em>`:''}</div><div class="pzi">${it}</div></div>`}).join('');
-  const note=(D.mnotes||{})[Y+'-'+pad(m+1)],rows=Math.ceil((f+n)/7),calH=(rows+1)*5.5,lH=lines*3.8+gc*1.9+(note?5:0);
-  return {h:9+Math.max(calH,lH)+4,html:`<div class="pzm"><div class="pzmh"><span>${MN[m].toUpperCase()}</span><small>${es.length} ${es.length==1?'activity':'activities'}</small></div><div class="pzmb"><div class="pzcal">${'MTWTFSS'.split('').map(x=>`<i>${x}</i>`).join('')}${c}</div><div class="pzl">${note?`<div class="pzn">${esc(note)}</div>`:''}${list||'<div class="pzn">No activities listed yet.</div>'}</div></div></div>`}};
- const pages=[];let cur=null,ci=0,used=0;const np=()=>{cur=[[],[]];pages.push(cur);ci=0;used=0};
- for(let m=0;m<12;m++){const b=blk(m);if(!cur)np();if(used+b.h>CAP&&cur[ci].length){if(ci==0){ci=1;used=0}else np()}cur[ci].push(b.html);used+=b.h+GAP}
+   return `<div class="pzg" style="--wc:${WC(w)};--wt:${WT(w)}"><div class="pzd"><b>${esc(new Date(k+'T00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric'}))}</b>${inm?'':'<small>'+MN[+k.slice(5,7)-1].slice(0,3)+'</small>'}${a.length>1?`<em>×${a.length}</em>`:''}</div><div class="pzi">${it}</div></div>`});
+  const note=(D.mnotes||{})[Y+'-'+pad(m+1)];
+  const render=(gs,first)=>`<div class="pzm"><div class="pzmh"><span>${MN[m].toUpperCase()}${first?'':' (continued)'}</span><small>${es.length} ${es.length==1?'activity':'activities'}</small></div><div class="pzmb">${first?`<div class="pzcal">${'MTWTFSS'.split('').map(x=>`<i>${x}</i>`).join('')}${c}</div>`:''}<div class="pzl">${first&&note?`<div class="pzn">${esc(note)}</div>`:''}${gs.join('')||'<div class="pzn">No activities listed yet.</div>'}</div></div></div>`;
+  return {groups,render}};
+ const pages=[];let cur=null,used=0;const np=()=>{cur=[];pages.push(cur);used=0};
+ for(let m=0;m<12;m++){const b=blk(m);if(!cur)np();let gs=b.groups.slice(),first=true;
+  for(let guard=0;guard<200;guard++){
+   const avail=CAP-used,h=mh(b.render(gs,first));
+   if(h<=avail){cur.push(b.render(gs,first));used+=h+GAP;break}
+   if(used>0&&h<=CAP&&avail<70){np();continue}
+   if(used>0&&avail<40){np();continue}
+   let k=gs.length-1;while(k>1&&mh(b.render(gs.slice(0,k),first))>avail)k--;
+   if(k<1)k=1;
+   cur.push(b.render(gs.slice(0,k),first));gs=gs.slice(k);first=false;np()}}
+ host.remove();
  const th=esc((D.themes||{})[Y]||''),lg=WN.map((x,i)=>`<s style="background:${WC(i)};color:${WT(i)}">${x}</s>`).join('');
- const sheets=pages.map((c,i)=>`<section class="pzp"><div class="pzh"><div class="pzt"><b>F.G.C.K MURANG'A L.C.A</b><span>CALENDAR OF EVENTS ${Y}</span></div><div class="pzth">${th}</div><div class="pzk">${lg}<br><u>2</u> on a day = number of activities that day · same-date activities share one date tag (×2)</div></div><div class="pzcols"><div class="pzcol">${c[0].join('')}</div><div class="pzcol">${c[1].join('')}</div></div><div class="pzf"><span>DEVELOPED BY CYRUS IRERI 0720872582</span><span>Page ${i+1} of ${pages.length}</span></div></section>`).join('');
- $('#main').innerHTML=`<div class="pn nop"><div class="yr"><button ${Y<=MINY?'disabled':''} onclick="yr(-1)">‹</button>${Y}<button onclick="yr(1)">›</button></div><p class="em">Pick the year, then print or save as PDF. Choose A4 · Landscape (set automatically) · tick “Background graphics” so colours are kept. ${pages.length} pages.</p><div style="text-align:center"><button class="on" onclick="window.print()">🖨 Print / Save as PDF</button></div></div><div><div class="pzw" id="pzw">${sheets}</div></div>`;prFit()}
+ const sheets=pages.map((c,i)=>`<section class="pzp"><div class="pzh"><div class="pzt"><b>F.G.C.K MURANG'A L.C.A</b><span>CALENDAR OF EVENTS ${Y}</span></div><div class="pzth">${th}</div><div class="pzk">${lg}<br><u>2</u> on a day = number of activities that day · same-date activities share one date tag (×2)</div></div><div class="pzcols"><div class="pzcol">${c.join('')}</div></div><div class="pzf"><span>DEVELOPED BY CYRUS IRERI 0720872582</span><span>Page ${i+1} of ${pages.length}</span></div></section>`).join('');
+ $('#main').innerHTML=`<div class="pn nop"><div class="yr"><button ${Y<=MINY?'disabled':''} onclick="yr(-1)">‹</button>${Y}<button onclick="yr(1)">›</button></div><p class="em">Pick the year, then print or save as PDF. Paper is A4 · Portrait (set automatically), one column flowing downwards · tick “Background graphics” so colours are kept. ${pages.length} pages.</p><div style="text-align:center"><button class="on" onclick="window.print()">🖨 Print / Save as PDF</button></div></div><div><div class="pzw" id="pzw">${sheets}</div></div>`;prFit()}
 function nav(d){sel='';yv=false;M+=d;if(M>11){Y++;M=0}else if(M<0){if(Y>MINY){Y--;M=11}else M=0}hs();go()}
 function yr(d){sel='';Y=Math.max(MINY,Y+d);hs();go()}
 function cal(){if(src=='mine')fd='';const vis=e=>!fd||(e.depts||[]).includes(fd),all=allEv().filter(vis),now=new Date(),td=ds(now.getFullYear(),now.getMonth(),now.getDate()),[tw0,tw1]=twk();
