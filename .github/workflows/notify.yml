@@ -8,7 +8,7 @@ jobs:
   notify:
     runs-on: ubuntu-latest
     env:
-      APP_ID: 9889292d-cbae-47d7-ad50-9229f7e22ad2
+      APP_ID: 0dac8f1a-db37-4f7a-8350-5c3a98b2089b
       RAW_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
       SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
     steps:
