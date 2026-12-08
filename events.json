@@ -8,7 +8,7 @@
   {
    "id": "dwholechurch",
    "name": "Whole Church",
-   "color": "#16a085"
+   "color": "#f1c40f"
   },
   {
    "id": "dyouth",
@@ -18,7 +18,7 @@
   {
    "id": "dsundayschool",
    "name": "Sunday School",
-   "color": "#d35400"
+   "color": "#e67e22"
   },
   {
    "id": "devangelism",
@@ -28,7 +28,7 @@
   {
    "id": "djunioryouth",
    "name": "Junior Youth",
-   "color": "#7f8c8d"
+   "color": "#00bcd4"
   },
   {
    "id": "dkmf",
@@ -38,52 +38,52 @@
   {
    "id": "dpw",
    "name": "P&W",
-   "color": "#0984e3"
+   "color": "#6d4c41"
   },
   {
    "id": "dushering",
    "name": "Ushering",
-   "color": "#6c5ce7"
+   "color": "#9e9e9e"
   },
   {
    "id": "dvvw",
    "name": "V.V.W",
-   "color": "#00b894"
+   "color": "#1e63d6"
   },
   {
    "id": "dcouples",
    "name": "Couples",
-   "color": "#e17055"
+   "color": "#c0392b"
   },
   {
    "id": "dyoungcouples",
    "name": "Young Couples",
-   "color": "#636e72"
+   "color": "#ff8a80"
   },
   {
    "id": "dexcandidate",
    "name": "Ex-Candidate",
-   "color": "#d63031"
+   "color": "#827717"
   },
   {
    "id": "dtrainingcommittee",
    "name": "Training Committee",
-   "color": "#fdcb6e"
+   "color": "#b2ff59"
   },
   {
    "id": "dwelfarewellness",
    "name": "Welfare & Wellness",
-   "color": "#a29bfe"
+   "color": "#ce93d8"
   },
   {
    "id": "dseniors",
    "name": "Seniors",
-   "color": "#55efc4"
+   "color": "#00796b"
   },
   {
    "id": "dprayercommittee",
    "name": "Prayer Committee",
-   "color": "#fab1a0"
+   "color": "#ad1457"
   }
  ],
  "events": [
@@ -127,7 +127,7 @@
    "mod": "2026-11-29T00:00:00Z"
   },
   {
-   "title": "Ex-Candidate Mentorshipprayer",
+   "title": "Ex-Candidate Mentorship & Prayer",
    "date": "2026-01-31",
    "end": "",
    "depts": [
@@ -153,7 +153,7 @@
    "mod": "2026-11-29T00:00:00Z"
   },
   {
-   "title": "Prayers & Agm",
+   "title": "Prayers & AGM",
    "date": "2026-02-01",
    "end": "",
    "depts": [
@@ -205,7 +205,7 @@
    "mod": "2026-11-29T00:00:00Z"
   },
   {
-   "title": "Bishopolic Visit",
+   "title": "Bishop’s Visit",
    "date": "2026-02-08",
    "end": "",
    "depts": [
@@ -413,7 +413,7 @@
    "mod": "2026-11-29T00:00:00Z"
   },
   {
-   "title": "Open Airs",
+   "title": "Open Air",
    "date": "2026-03-12",
    "end": "2026-03-15",
    "depts": [
@@ -426,7 +426,7 @@
    "mod": "2026-11-29T00:00:00Z"
   },
   {
-   "title": "Teacher’s Training",
+   "title": "Teachers’ Training",
    "date": "2026-03-15",
    "end": "",
    "depts": [
@@ -713,7 +713,7 @@
    "mod": "2026-11-29T00:00:00Z"
   },
   {
-   "title": "Teachers Prayer Retreat",
+   "title": "Teachers’ Prayer Retreat",
    "date": "2026-05-01",
    "end": "",
    "depts": [
@@ -765,7 +765,7 @@
    "mod": "2026-11-29T00:00:00Z"
   },
   {
-   "title": "Prayer",
+   "title": "Prayers",
    "date": "2026-05-03",
    "end": "",
    "depts": [
@@ -817,7 +817,7 @@
    "mod": "2026-11-29T00:00:00Z"
   },
   {
-   "title": "Teacher’s Training",
+   "title": "Teachers’ Training",
    "date": "2026-05-16",
    "end": "",
    "depts": [
@@ -856,7 +856,7 @@
    "mod": "2026-11-29T00:00:00Z"
   },
   {
-   "title": "Leader’s Training",
+   "title": "Leaders’ Training",
    "date": "2026-05-30",
    "end": "",
    "depts": [
@@ -1233,7 +1233,7 @@
    "mod": "2026-11-29T00:00:00Z"
   },
   {
-   "title": "Children’s Home/Elderly’ Visit",
+   "title": "Children’s Home & Elderly Visit",
    "date": "2026-08-08",
    "end": "",
    "depts": [
@@ -1480,7 +1480,7 @@
    "mod": "2026-11-29T00:00:00Z"
   },
   {
-   "title": "Youth Sunday & Chapo Fest",
+   "title": "Youth Sunday & Chapo Festival",
    "date": "2026-10-04",
    "end": "2026-10-07",
    "depts": [
@@ -1519,7 +1519,7 @@
    "mod": "2026-11-29T00:00:00Z"
   },
   {
-   "title": "Teacher’s Retreat",
+   "title": "Teachers’ Retreat",
    "date": "2026-10-10",
    "end": "",
    "depts": [
@@ -1688,7 +1688,7 @@
    "mod": "2026-11-29T00:00:00Z"
   },
   {
-   "title": "Open Airs",
+   "title": "Open Air",
    "date": "2026-10-29",
    "end": "2026-11-01",
    "depts": [
@@ -1766,7 +1766,7 @@
    "mod": "2026-11-29T00:00:00Z"
   },
   {
-   "title": "Boys To Men Of Honor Program",
+   "title": "Boys To Men Of Honour Programme",
    "date": "2026-11-09",
    "end": "2026-11-11",
    "depts": [
@@ -1792,7 +1792,7 @@
    "mod": "2026-11-29T00:00:00Z"
   },
   {
-   "title": "Leaders Retreat",
+   "title": "Leaders’ Retreat",
    "date": "2026-11-14",
    "end": "",
    "depts": [
@@ -1844,7 +1844,7 @@
    "mod": "2026-11-29T00:00:00Z"
   },
   {
-   "title": "Workers Goat Eating",
+   "title": "Workers’ Goat Eating",
    "date": "2026-11-29",
    "end": "",
    "depts": [
@@ -2022,7 +2022,7 @@
  "gallery": [
   {
    "id": "gmx3hexq2",
-   "title": "Teen Sunday",
+   "title": "Teens Sunday",
    "date": "2026-11-29",
    "url": "https://photos.app.goo.gl/fQRHPUyNShPzY2xa9",
    "note": "",
